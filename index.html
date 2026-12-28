@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wobble's Marble Race</title>
+<title>Wizard Wobble's Marble Race</title>
 <meta name="description" content="A watch-and-cheer marble race for kids. Pick a course, cheer for a favorite and build your own racers. No ads.">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wobble's Race"><meta name="theme-color" content="#ffcf3f">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Wizard Wobble"><meta name="theme-color" content="#ffcf3f">
 <style>
 @font-face{font-family:"Lilita One";src:url(fonts/lilita-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Nunito;src:url(fonts/nunito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -37,7 +37,7 @@ header{display:flex;align-items:center;gap:12px}
 @media(min-width:860px){#app{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) 320px;padding:16px;gap:12px}header{grid-column:1/-1}h1{font-size:36px}#stage{grid-row:2/4}#roster{grid-area:2/2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;overflow:auto}#roster button{width:auto}#bar{grid-area:3/2;flex-wrap:wrap}#bar button{flex:1}#bar #go{flex:1 0 100%;min-height:56px}}
 </style>
 <div id="app">
-<header><button id="home">Courses</button><div id="where"><h1 id="title">Wobble's Marble Race</h1><div id="info" aria-live="polite"></div></div></header>
+<header><button id="home">Courses</button><div id="where"><h1 id="title">Wizard Wobble's Marble Race</h1><div id="info" aria-live="polite"></div></div></header>
 <div id="stage"><canvas id="cv" role="img" aria-label="Race course with racers falling through obstacles"></canvas></div>
 <div id="roster" aria-label="Tap a racer to cheer for it"></div>
 <div id="bar"><button id="go">Start race</button><button id="speed" aria-label="Race speed">1x</button><button id="snd">Music</button><button id="edit">Racers</button></div>
@@ -56,7 +56,7 @@ header{display:flex;align-items:center;gap:12px}
 #pick{position:fixed;top:0;right:0;bottom:0;left:0;z-index:6;background:#ffcf3f;overflow:auto;padding:18px 14px 24px}
 #brand{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto 10px}
 #brand canvas{width:clamp(96px,26vw,140px);height:clamp(96px,26vw,140px);flex:none}
-#pick #brand h1{display:block;flex:0 1 auto;white-space:normal;font-size:clamp(32px,9vw,56px);line-height:1;max-width:7.2em}
+#pick #brand h1{display:block;flex:0 1 auto;white-space:normal;font-size:clamp(25px,8vw,56px);line-height:1.02;max-width:8.6em}
 #pick h2{font-size:clamp(21px,5vw,28px);text-align:center;margin:0 0 12px}
 #worlds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:900px;margin:auto}
 #worlds button{padding:0;overflow:hidden;border-width:4px;border-radius:24px;display:flex;flex-direction:column;text-align:center}
@@ -65,7 +65,7 @@ header{display:flex;align-items:center;gap:12px}
 #worlds span{font-size:14px;padding:0 6px 10px;min-height:30px}
 @media(max-width:340px){#worlds{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div id="pick" role="dialog" aria-modal="true" aria-label="Pick your course"><div id="brand"><canvas id="wobble" width="300" height="300" role="img" aria-label="Wobble the wizard"></canvas><h1>Wobble's Marble Race</h1></div><h2 id="pickWhat">Pick your course</h2><div id="worlds"></div><div id="makeRow"><h2>Make your own racers</h2><button id="openMine"><canvas id="minePic" width="960" height="250"></canvas><b>My characters</b><span id="mineNote"></span></button></div><button id="pickBack" hidden>Back to my characters</button></div>
+<div id="pick" role="dialog" aria-modal="true" aria-label="Pick your course"><div id="brand"><canvas id="wobble" width="300" height="300" role="img" aria-label="Wobble the wizard"></canvas><h1>Wizard Wobble's Marble Race</h1></div><h2 id="pickWhat">Pick your course</h2><div id="worlds"></div><div id="makeRow"><h2>Make your own racers</h2><button id="openMine"><canvas id="minePic" width="960" height="250"></canvas><b>My characters</b><span id="mineNote"></span></button></div><button id="pickBack" hidden>Back to my characters</button></div>
 <style>
 .sheet{position:fixed;top:0;right:0;bottom:0;left:0;z-index:7;background:#ffb3d1;overflow:auto;padding:14px 14px calc(20px + env(safe-area-inset-bottom,0px))}
 .sheet>*{max-width:820px;margin-inline:auto}.sheet h2{font-size:32px}

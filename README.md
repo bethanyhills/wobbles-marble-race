@@ -1,8 +1,9 @@
-# Wobble's Marble Race
+# Wizard Wobble's Marble Race
 
 A watch-and-cheer marble race for kids, hosted by Wobble the wizard. Pick a course, cheer for a favorite, and build your own racers.
 
 No ads, accounts or tracking. Names, characters and settings are saved only in the player's browser.
+
 ## Try it
 
 Try it at https://bethanyhills.github.io/wobbles-marble-race/
