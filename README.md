@@ -4,6 +4,10 @@ A watch-and-cheer marble race for kids, hosted by Wobble the wizard. Pick a worl
 
 No ads, accounts or tracking. Names, characters and settings are saved only in the player's browser.
 
+## Try it
+
+Try is at https://bethanyhills.github.io/wobbles-marble-race/
+
 ## Run it
 
 Serve this folder with any static web server and open `index.html`. There is no build step.
